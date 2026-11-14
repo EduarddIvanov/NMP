@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+Manifest.toml
+*.jl.cov
+*.jl.mem
+*.docx
+*.pdf
+текст.txt
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
