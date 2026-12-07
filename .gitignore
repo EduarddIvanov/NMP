@@ -1,0 +1,12 @@
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+zig-cache/
+.zig-cache/
+zig-out/
+*.docx
+*.pdf
+.vscode/
+.idea/
